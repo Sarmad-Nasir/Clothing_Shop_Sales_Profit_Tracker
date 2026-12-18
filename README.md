@@ -12,7 +12,7 @@ Key Features
 - Total Expenses: 36,700 PKR
 - Net Profit: -8,700 PKR (-13.68% margin)
 
-Note: Fixed monthly expenses against partial-week sample sales illustrate why tracking top-line sales alone hides profitability.
+Note: Fixed monthly expenses against partial week sample sales illustrate why tracking top line sales alone hides profitability.
 
 
 ![Dashboard Preview](Clothing_Profit_Tracker.jpeg)
